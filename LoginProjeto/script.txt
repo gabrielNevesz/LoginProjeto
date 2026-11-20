@@ -1,0 +1,12 @@
+create database if not exists dblogin;
+use dblogin;
+
+create table if not exists usuarios(
+Id int auto_increment primary key,
+Nome varchar(80) not null,
+Email varchar(150) not null unique,
+Senha varchar(120) not null,
+DataConta datetime default current_timestamp
+);
+
+select * from usuarios;

@@ -1,6 +1,4 @@
-﻿using System.Globalization;
-
-namespace LoginProjeto.Models
+﻿namespace LoginProjeto.Models
 {
     public class UsuarioModel
     {

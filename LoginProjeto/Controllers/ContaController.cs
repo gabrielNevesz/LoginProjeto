@@ -48,6 +48,7 @@ namespace LoginProjeto.Controllers
             }
 
             ViewBag.Erro = "Erro ao cadastrar usuário.";
+            return View();
         }
 
         [HttpGet]

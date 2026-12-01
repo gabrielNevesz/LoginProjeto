@@ -11,7 +11,7 @@ namespace LoginProjeto.Repositories
         private readonly PasswordHasher<UsuarioModel> _password;
         public UsuarioRepositorio(IConfiguration configuration)
         {
-            _connectionString = configuration.GetConnectionString("Connection") ?? string.Empty;
+            _connectionString = configuration.GetConnectionString("DefaultConnection") ?? string.Empty;
             _password = new PasswordHasher<UsuarioModel>();
         }
     public async Task<bool> Cadastrar(UsuarioModel usuario, string senhaPura)
